@@ -1,0 +1,8 @@
+# my work on bashscripting
+ so far i have been able to create an interactive bashscript and i used the case function to be able to choose from options that the user is required to choose
+
+### adding images of my work done
+
+![local image](image2.png)
+![local image](image3.png)
+![local image](image4.png)
